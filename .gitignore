@@ -1,0 +1,11 @@
+# Editor files
+*.swp
+
+# Environment files
+.env
+
+# Build/Test files
+obj/
+build/
+bin/
+test/
