@@ -36,7 +36,7 @@ The minimum cost is: 4
 
 ## Cloning
 ```sh
-git clone https://github.com/progintro/hw2-metallaxis.git
+git clone https://github.com/metallaxis/elevator-problem.git
 ```
 
 ## Compiling
